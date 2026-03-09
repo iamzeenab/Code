@@ -53,3 +53,61 @@
             </footer>
             </body>
           </html>
+
+/*Reset default margin*/
+.{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*Body styling*/
+body{
+  font-family: 10px;
+  background-color: whitesmoke;
+  color: black;
+  line-height: 1.6;
+}
+/*Header*/
+header{
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+/*Sections*/
+section{
+  padding: 20px 10px;
+  max-width: 300px;
+  margin: auto;
+  color: black;
+  border: hr;
+}
+/*Section Tiles*/
+h2{
+  margin-bottom: 15px;
+  color: black;
+}
+/*Project Cards*/
+project-card{
+  background: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 3px;
+}
+/*Contact*/
+.contact{
+  text-align: center;
+  background-color: white;
+ color: blue;
+  padding: 10px 5px;
+  margin-top: 5px;
+}
+/*Footer*/
+footer{
+  text-align: center;
+  padding: 15px;
+  background: black;
+  color: white;
+  margin-top: 20px;
+}
+
